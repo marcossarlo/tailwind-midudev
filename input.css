@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@plugin '@midudev/tailwind-animations';
+
+@font-face {
+    font-family: 'Saira';
+    src: url('/assets/fonts/Saira-VariableFont_wdth,wght.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+}
+
+@theme {
+    /* Colores */
+    --color-myprimary: #bac6ef;
+
+    /* Fuentes */
+    --font-sans: 'Saira', system-ui, sans-serif;
+    /* --font-display: 'Saira', system-ui, sans-serif; */
+
+    /* Breackpoints */
+    --breakpoint-xs: 350px;
+
+}
+
+.social-button {
+    @apply
+    p-2 size-12 sm:size-16 flex items-center justify-center rounded-full hover:scale-110 transition-transform
+}
